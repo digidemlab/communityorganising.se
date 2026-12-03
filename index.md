@@ -99,7 +99,7 @@ personer från det arbetsliv som efterfrågat utbildningen.
 Vi ses i Göteborg 3 gånger och varje träff är 2 heldagar på torsdag och fredag.
 * 14–15 januari 2027
 * 4–5 mars 2027
-* 21–22 maj 2027
+* 20–21 maj 2027
 
 ### Delkurser, kursmål och examination
 
